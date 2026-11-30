@@ -1,6 +1,6 @@
 // Auto-generated — do not edit manually
 var ROSTER_DATA = {
-  "updated": "2026-11-29T18:25:06.487940",
+  "updated": "2026-11-30T23:01:02.825183",
   "season": "2025-26",
   "nba": [
     {
